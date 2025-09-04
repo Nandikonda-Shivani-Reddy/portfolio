@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Shivani Reddy Nandikonda</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Shivani</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="resume.html" class="nav-link active">Resume</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Resume Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title fade-in">My Resume</h1>
+            <p class="page-subtitle fade-in">Download my resume or view it online</p>
+        </div>
+    </section>
+
+    <!-- Resume Downloads -->
+    <section class="resume-downloads">
+        <div class="container">
+            <div class="download-cards">
+                <div class="download-card fade-in">
+                    <div class="download-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3>Latest Resume</h3>
+                    <p>Updated resume with all recent experiences and skills</p>
+                    <a href="assets/resumes/shivani_reddy_nandikonda.resume (1).pdf" download class="btn btn-primary">
+                        <i class="fas fa-download"></i> Download PDF
+                    </a>
+                </div>
+                <div class="download-card fade-in">
+                    <div class="download-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Alternative Format</h3>
+                    <p>Alternative version of my resume for different requirements</p>
+                    <a href="assets/resumes/shivani.pdf" download class="btn btn-secondary">
+                        <i class="fas fa-download"></i> Download PDF
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PDF Viewer -->
+    <section class="pdf-viewer-section">
+        <div class="container">
+            <h2 class="section-title">Resume Preview</h2>
+            <div class="pdf-viewer-container fade-in">
+                <div class="pdf-controls">
+                    <button id="prevPage" class="btn btn-small"><i class="fas fa-chevron-left"></i> Previous</button>
+                    <span id="pageInfo">Page 1</span>
+                    <button id="nextPage" class="btn btn-small">Next <i class="fas fa-chevron-right"></i></button>
+                    <a href="assets/resumes/shivani_reddy_nandikonda.resume (1).pdf" target="_blank" class="btn btn-small">
+                        <i class="fas fa-external-link-alt"></i> Full Screen
+                    </a>
+                </div>
+                <div class="pdf-embed">
+                    <object data="assets/resumes/shivani_reddy_nandikonda.resume (1).pdf" type="application/pdf" width="100%" height="600px">
+                        <p>Unable to display PDF file. <a href="assets/resumes/shivani_reddy_nandikonda.resume (1).pdf" download>Download</a> instead.</p>
+                    </object>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Summary -->
+    <section class="resume-summary">
+        <div class="container">
+            <h2 class="section-title">Quick Summary</h2>
+            <div class="summary-grid">
+                <div class="summary-card fade-in">
+                    <h3>Education</h3>
+                    <p>Computer Science background with focus on Software Engineering and Application Development</p>
+                </div>
+                <div class="summary-card fade-in">
+                    <h3>Experience</h3>
+                    <p>Hands-on experience in full-stack development, software architecture, and modern programming practices</p>
+                </div>
+                <div class="summary-card fade-in">
+                    <h3>Skills</h3>
+                    <p>JavaScript, Python, React, Node.js, Databases, Cloud Computing, DevOps</p>
+                </div>
+                <div class="summary-card fade-in">
+                    <h3>Interests</h3>
+                    <p>Full-Stack Development, System Design, Cloud Computing, Artificial Intelligence, Machine Learning, Open Source Contributions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="resume-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Interested in Working Together?</h2>
+                <p>Let's discuss how my skills and experience can contribute to your team</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+                    <a href="projects.html" class="btn btn-secondary">View Projects</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Shivani Reddy Nandikonda. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/shivani-reddy-nandikonda" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Nandikonda-Shivani-Reddy" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:shivanireddynandikonda@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

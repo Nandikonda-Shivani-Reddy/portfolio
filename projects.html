@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Shivani Reddy Nandikonda</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Shivani</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="resume.html" class="nav-link">Resume</a>
+                <a href="projects.html" class="nav-link active">Projects</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Projects Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title fade-in">My Projects</h1>
+            <p class="page-subtitle fade-in">A showcase of my work in software development and machine learning</p>
+        </div>
+    </section>
+
+    <!-- Project Filter -->
+    <section class="project-filter">
+        <div class="container">
+            <div class="filter-buttons fade-in">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web-dev">Web Development</button>
+                <button class="filter-btn" data-filter="machine-learning">Machine Learning</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-section">
+        <div class="container">
+            <div class="projects-grid">
+                <!-- Web Development Projects -->
+                <div class="project-card fade-in" data-category="web-dev">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/667eea/ffffff?text=SpaceX+Tracker" alt="SpaceX Launch Tracker">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Nandikonda-Shivani-Reddy/spacex-launch-tracker" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="https://github.com/Nandikonda-Shivani-Reddy/spacex-launch-tracker" target="_blank" class="project-github"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>SpaceX Launch Tracker</h3>
+                        <p>Developed a real-time web application to provide live updates on SpaceX launches. Integrated RESTful APIs to dynamically fetch and display mission details with an interactive user-friendly interface for optimal experience.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">REST APIs</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                            <span class="tech-tag">Real-time Updates</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Machine Learning Projects -->
+                <div class="project-card fade-in" data-category="machine-learning">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/f093fb/ffffff?text=Sign+Language+AI" alt="AI Sign Language Translation">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Nandikonda-Shivani-Reddy/ai-sign-language-translation" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="https://github.com/Nandikonda-Shivani-Reddy/ai-sign-language-translation" target="_blank" class="project-github"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI-Powered Real-Time Sign Language Translation</h3>
+                        <p>Developed an application that translates spoken language into sign language gestures using AI-based recognition techniques. Designed an intuitive UI to improve accessibility for the hearing-impaired.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">AI/ML</span>
+                            <span class="tech-tag">Computer Vision</span>
+                            <span class="tech-tag">Real-time Processing</span>
+                        </div>
+                        <div class="project-date">
+                            <small><i class="fas fa-calendar-alt"></i> Dec 2024 - Feb 2025</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Shivani Reddy Nandikonda. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/shivani-reddy-nandikonda" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Nandikonda-Shivani-Reddy" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:shivanireddynandikonda@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
