@@ -2,6 +2,8 @@
 
 A modern, responsive portfolio website built with HTML, CSS, and JavaScript.
 
+🌐 **Live Site**: https://nandikonda-shivani-reddy.github.io/portfolio/
+
 ## 🚀 Features
 
 - **Responsive Design**: Works perfectly on desktop, tablet, and mobile devices
